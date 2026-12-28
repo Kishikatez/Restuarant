@@ -1,0 +1,96 @@
+2026-12-28T11:30:55.387+05:30  INFO 4728 --- [Restuarant] [main] o.r.restuarant.RestuarantApplication     : Starting RestuarantApplication using Java 25.0.2 with PID 4728 (D:\Spring\Restuarant\target\classes started by SK in D:\Spring\Restuarant)
+2026-12-28T11:30:55.389+05:30 DEBUG 4728 --- [Restuarant] [main] o.r.restuarant.RestuarantApplication     : Running with Spring Boot v4.2.1, Spring v7.1.1
+2026-12-28T11:30:55.390+05:30  INFO 4728 --- [Restuarant] [main] o.r.restuarant.RestuarantApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-28T11:30:56.053+05:30  INFO 4728 --- [Restuarant] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-28T11:30:56.091+05:30  INFO 4728 --- [Restuarant] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 30 ms. Found 1 JPA repository interface.
+2026-12-28T11:30:56.446+05:30  INFO 4728 --- [Restuarant] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-28T11:30:56.457+05:30  INFO 4728 --- [Restuarant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-28T11:30:56.457+05:30  INFO 4728 --- [Restuarant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-28T11:30:56.504+05:30  INFO 4728 --- [Restuarant] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1068 ms
+2026-12-28T11:30:56.629+05:30  INFO 4728 --- [Restuarant] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-28T11:30:56.670+05:30  INFO 4728 --- [Restuarant] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.18.Final
+2026-12-28T11:30:56.987+05:30  INFO 4728 --- [Restuarant] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-28T11:30:57.012+05:30  INFO 4728 --- [Restuarant] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-28T11:30:57.317+05:30  INFO 4728 --- [Restuarant] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4bc21e34
+2026-12-28T11:30:57.319+05:30  INFO 4728 --- [Restuarant] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-28T11:30:57.406+05:30  INFO 4728 --- [Restuarant] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/restuarant]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.40
+	Default catalog/schema: restuarant/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-28T11:30:58.087+05:30  INFO 4728 --- [Restuarant] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-28T11:30:58.188+05:30  INFO 4728 --- [Restuarant] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-28T11:30:58.244+05:30  INFO 4728 --- [Restuarant] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-28T11:30:58.468+05:30  WARN 4728 --- [Restuarant] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-28T11:30:58.810+05:30  INFO 4728 --- [Restuarant] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-28T11:30:58.815+05:30  INFO 4728 --- [Restuarant] [main] o.r.restuarant.RestuarantApplication     : Started RestuarantApplication in 3.874 seconds (process running for 4.284)
+2026-12-28T11:30:58.818+05:30  WARN 4728 --- [Restuarant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-28T11:30:58.818+05:30  WARN 4728 --- [Restuarant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-28T11:31:11.267+05:30  INFO 4728 --- [Restuarant] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-28T11:31:11.268+05:30  INFO 4728 --- [Restuarant] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-28T11:31:11.269+05:30  INFO 4728 --- [Restuarant] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-28T11:31:11.293+05:30  INFO 4728 --- [Restuarant] [http-nio-8080-exec-3] o.r.r.service.RestuarantService          : Fetching restaurants with isOpen=false
+2026-12-28T11:31:11.566+05:30 DEBUG 4728 --- [Restuarant] [http-nio-8080-exec-3] org.hibernate.SQL                        : select r1_0.id,r1_0.address,r1_0.cusine_type,r1_0.email,r1_0.is_open,r1_0.owner_name,r1_0.phone_number,r1_0.rating,r1_0.restuarant_name from restuarant r1_0 where r1_0.is_open=?
+2026-12-28T11:31:11.569+05:30 TRACE 4728 --- [Restuarant] [http-nio-8080-exec-3] org.hibernate.orm.jdbc.bind              : binding parameter (1:BOOLEAN) <- [false]
+2026-12-28T11:31:11.599+05:30 DEBUG 4728 --- [Restuarant] [http-nio-8080-exec-3] o.r.r.service.RestuarantService          : Found 8 restaurants
+2026-12-28T11:32:02.746+05:30  INFO 4728 --- [Restuarant] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-28T11:32:02.758+05:30  INFO 4728 --- [Restuarant] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-28T11:32:02.761+05:30  INFO 4728 --- [Restuarant] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-28T11:32:02.763+05:30  INFO 4728 --- [Restuarant] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-28T11:32:02.768+05:30  INFO 4728 --- [Restuarant] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-28T11:32:04.409+05:30  INFO 1432 --- [Restuarant] [main] o.r.restuarant.RestuarantApplication     : Starting RestuarantApplication using Java 25.0.2 with PID 1432 (D:\Spring\Restuarant\target\classes started by SK in D:\Spring\Restuarant)
+2026-12-28T11:32:04.412+05:30 DEBUG 1432 --- [Restuarant] [main] o.r.restuarant.RestuarantApplication     : Running with Spring Boot v4.2.1, Spring v7.1.1
+2026-12-28T11:32:04.413+05:30  INFO 1432 --- [Restuarant] [main] o.r.restuarant.RestuarantApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-28T11:32:05.159+05:30  INFO 1432 --- [Restuarant] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-28T11:32:05.198+05:30  INFO 1432 --- [Restuarant] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 32 ms. Found 1 JPA repository interface.
+2026-12-28T11:32:05.538+05:30  INFO 1432 --- [Restuarant] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-28T11:32:05.549+05:30  INFO 1432 --- [Restuarant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-28T11:32:05.550+05:30  INFO 1432 --- [Restuarant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-28T11:32:05.594+05:30  INFO 1432 --- [Restuarant] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1131 ms
+2026-12-28T11:32:05.713+05:30  INFO 1432 --- [Restuarant] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-28T11:32:05.756+05:30  INFO 1432 --- [Restuarant] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.18.Final
+2026-12-28T11:32:06.063+05:30  INFO 1432 --- [Restuarant] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-28T11:32:06.086+05:30  INFO 1432 --- [Restuarant] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-28T11:32:06.468+05:30  INFO 1432 --- [Restuarant] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@ace2408
+2026-12-28T11:32:06.470+05:30  INFO 1432 --- [Restuarant] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-28T11:32:06.548+05:30  INFO 1432 --- [Restuarant] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/restuarant]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.40
+	Default catalog/schema: restuarant/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-28T11:32:07.207+05:30  INFO 1432 --- [Restuarant] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-28T11:32:07.251+05:30  INFO 1432 --- [Restuarant] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-28T11:32:07.307+05:30  INFO 1432 --- [Restuarant] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-28T11:32:07.529+05:30  WARN 1432 --- [Restuarant] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-28T11:32:07.867+05:30  INFO 1432 --- [Restuarant] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-28T11:32:07.872+05:30  INFO 1432 --- [Restuarant] [main] o.r.restuarant.RestuarantApplication     : Started RestuarantApplication in 3.869 seconds (process running for 4.29)
+2026-12-28T11:32:07.874+05:30  WARN 1432 --- [Restuarant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-28T11:32:07.874+05:30  WARN 1432 --- [Restuarant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+
+
+
+2026-12-28T11:32:45.441+05:30  INFO 1432 --- [Restuarant] [http-nio-8080-exec-6] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-28T11:32:45.441+05:30  INFO 1432 --- [Restuarant] [http-nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-28T11:32:45.442+05:30  INFO 1432 --- [Restuarant] [http-nio-8080-exec-6] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-28T11:32:45.467+05:30  INFO 1432 --- [Restuarant] [http-nio-8080-exec-6] o.r.r.service.RestuarantService          : Fetching restaurants with isOpen=false
+2026-12-28T11:32:45.779+05:30 DEBUG 1432 --- [Restuarant] [http-nio-8080-exec-6] org.hibernate.SQL                        : select r1_0.id,r1_0.address,r1_0.cusine_type,r1_0.email,r1_0.is_open,r1_0.owner_name,r1_0.phone_number,r1_0.rating,r1_0.restuarant_name from restuarant r1_0 where r1_0.is_open=?
+2026-12-28T11:32:45.781+05:30 TRACE 1432 --- [Restuarant] [http-nio-8080-exec-6] org.hibernate.orm.jdbc.bind              : binding parameter (1:BOOLEAN) <- [false]
+2026-12-28T11:32:45.816+05:30 DEBUG 1432 --- [Restuarant] [http-nio-8080-exec-6] o.r.r.service.RestuarantService          : Found 8 restaurants
+2026-12-28T11:34:39.920+05:30  INFO 1432 --- [Restuarant] [http-nio-8080-exec-10] o.r.r.service.RestuarantService          : Fetching restaurants with isOpen=false
+2026-12-28T11:34:39.922+05:30 DEBUG 1432 --- [Restuarant] [http-nio-8080-exec-10] org.hibernate.SQL                        : select r1_0.id,r1_0.address,r1_0.cusine_type,r1_0.email,r1_0.is_open,r1_0.owner_name,r1_0.phone_number,r1_0.rating,r1_0.restuarant_name from restuarant r1_0 where r1_0.is_open=?
+2026-12-28T11:34:39.922+05:30 TRACE 1432 --- [Restuarant] [http-nio-8080-exec-10] org.hibernate.orm.jdbc.bind              : binding parameter (1:BOOLEAN) <- [false]
+2026-12-28T11:34:39.925+05:30 DEBUG 1432 --- [Restuarant] [http-nio-8080-exec-10] o.r.r.service.RestuarantService          : Found 8 restaurants
