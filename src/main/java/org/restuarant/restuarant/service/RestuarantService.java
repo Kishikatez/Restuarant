@@ -8,8 +8,10 @@ import org.restuarant.restuarant.dto.RestuarantNameNumber;
 import org.restuarant.restuarant.entity.Restuarant;
 import org.restuarant.restuarant.repository.RestuarantRepository;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
-
+import org.springframework.web.bind.annotation.ExceptionHandler;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -58,6 +60,10 @@ public class RestuarantService {
         log.info("Deleted the whole entity");
         return delted;
     }
+//    @ExceptionHandler(ResourceNotFoundException.class)
+//    public ResponseEntity<String> handleNotFound(ResourceNotFoundException ex) {
+//        return new ResponseEntity<>(ex.getMessage(), HttpStatus.NOT_FOUND);
+//    }
 
     // dtos--------------------------------------
 
@@ -157,5 +163,14 @@ public class RestuarantService {
          List<Restuarant> restuarants= restuarantRepository.findByIsOpen(isOpen);
         log.debug("Found {} restaurants", restuarants.size());
         return restuarants;
+    }
+
+    public void deleteAllRestuarant() {
+        restuarantRepository.deleteAll();
+
+    }
+
+    public List<Restuarant> getRestuarantByIsOpenAndRating(Boolean isOpen, double rating) {
+        return restuarantRepository.findByIsOpenAndRating(isOpen,rating);
     }
 }

@@ -5,6 +5,7 @@ import org.restuarant.restuarant.dto.RestuarantNameNumber;
 import org.restuarant.restuarant.entity.Restuarant;
 import org.restuarant.restuarant.service.RestuarantService;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.repository.query.Param;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -58,6 +59,12 @@ public class RestuarantController {
         return new ResponseEntity<>(deleted,HttpStatus.OK);
     }
 
+    @DeleteMapping("/restuarant/deleteall")
+    public String deleteAllRestuarant(){
+        restuarantService.deleteAllRestuarant();
+        return "All Entities Successfully Deleted";
+    }
+
 
     //------------ DTOS
     @PostMapping("/restuarant/dto")
@@ -91,6 +98,11 @@ public class RestuarantController {
     @GetMapping("/restuarant/getting/{open}")
     public List<Restuarant> getRestuarantByOpen(@PathVariable("open") Boolean open){
         return restuarantService.getResturantByOpen(open);
+    }
+
+    @PostMapping("/restuarant/filter")
+    public List<Restuarant> getRestuarantByIsOpenAndRating(@Param("isOpen") Boolean isOpen,@Param("rating") double rating){
+        return restuarantService.getRestuarantByIsOpenAndRating(isOpen,rating);
     }
 
 

@@ -16,7 +16,7 @@ import lombok.NoArgsConstructor;
 public class Restuarant {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int id;
+    private Integer id;
     private String restuarantName;
     private String ownerName;
     private String email;
@@ -25,5 +25,9 @@ public class Restuarant {
     private String cusineType;
     private Boolean isOpen;
     private double rating;
+
+//    static void main() {
+//        email.indexOf()
+//    }
 
 }
